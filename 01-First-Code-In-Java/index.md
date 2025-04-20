@@ -9,7 +9,7 @@ The first Java program usually prints "Hello, World!" to the console. It helps i
 ```java
 public class HelloWorld {
     public static void main(String[] args) {
-        System.out.println("Hello, World!");
+        System.out.println("Hello,World!");
     }
 }
 ```
