@@ -137,17 +137,13 @@ Used to combine multiple conditions:
 | Operator       | Meaning     | Example                     |
 | -------------- | ----------- | --------------------------- |
 | `&&`           | Logical AND | `x > 10 && x < 20`          |
-| `&#124;&#124;` | Logical OR  | `x < 5 &#124;&#124; x > 15` |
+| `\|\|`         | Logical OR  | `x < 5 \|\| x > 15`         |
 | `!`            | Logical NOT | `!(x > 10)`                 |
 
 ```java
 int age = 25;
 System.out.println(age > 18 && age < 60);  // true
 ```
-
----
-
-## Control Flow, Loops & Classes
 
 ---
 
